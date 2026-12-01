@@ -50,7 +50,7 @@ function ApDexMetrics({
 						servicename,
 						tagFilterItems,
 						topLevelOperationsRoute,
-						threashold: thresholdValue || 0,
+						threashold: thresholdValue ?? 0,
 						delta: delta || false,
 						metricsBuckets: metricsBuckets || [],
 						dotMetricsEnabled,
@@ -84,7 +84,7 @@ function ApDexMetrics({
 	);
 
 	const threshold: ReactNode = useMemo(() => {
-		if (thresholdValue) {
+		if (thresholdValue !== undefined) {
 			return <DisplayThreshold threshold={thresholdValue} />;
 		}
 		return null;
